@@ -1,0 +1,20 @@
+{
+  "version": "1.0.3",
+  "rc": 1,
+  "branch": "rc/1.0.3-rc.1",
+  "baseMaster": "d7b60887055bd7350395673d3e9375aa42cc2bc7",
+  "baseTag": "v1.0.2",
+  "tasks": [
+    1761
+  ],
+  "taskRepository": "ControleOnline/app-community",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/smoke-tests-playground": "e80d1d9559ba543958483bbb319f8b08e79772c3"
+  },
+  "sources": {
+    "versão de produção v1.0.2": "d7b60887055bd7350395673d3e9375aa42cc2bc7",
+    "staging": "2b393a8f66d4ea84fbe540b4ef79821526761ab8",
+    "dev": "f061d887b29c5deb2ad99b12d13f0f71b688dfc5"
+  }
+}
